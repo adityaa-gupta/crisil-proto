@@ -174,7 +174,10 @@ export function ScoreDrawer({ payload, basePath = "" }: { payload: Payload; base
           >
             ← Previous
           </button>
-          <Link href={`${basePath}/country/${country.slug}`} className="text-sm font-medium text-focus underline underline-offset-2">
+          <Link
+            href={`${basePath}/country/${country.slug}`}
+            className="text-sm font-medium text-focus underline underline-offset-2"
+          >
             View full country page
           </Link>
           <button

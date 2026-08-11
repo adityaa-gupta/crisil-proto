@@ -43,6 +43,15 @@ body {
   }
 }
 
+/* Chromeless embed mode (?embed=1) — set by the inline script in
+   app/layout.tsx before paint. The header repeats the host page's own
+   nav/branding when embedded, so it's hidden; the sample-data banner and
+   footer disclaimer are compliance content, not chrome, and are never
+   gated by this rule. */
+[data-embed="1"] #site-header {
+  display: none;
+}
+
 /* Minimal prose styling for sanitised methodology markdown — the schema in
    components/ui/Markdown.tsx only ever emits headings, paragraphs, lists,
    links, and emphasis, so this is the entire surface to style. */

@@ -33,6 +33,9 @@ export function LandingContent({ payload, basePath = "" }: { payload: Payload; b
         </div>
       </div>
 
+      {/* Suspense only around the drawer, which renders null in the common
+          (no ?country=&pillar=) case — nothing visible is deferred here,
+          unlike gating the matrix/header behind useSearchParams. */}
       <Suspense>
         <ScoreDrawer payload={payload} basePath={basePath} />
       </Suspense>
