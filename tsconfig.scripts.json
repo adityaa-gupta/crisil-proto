@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "noEmit": false,
+    "rootDir": ".",
+    "outDir": ".scripts-build",
+    "types": ["node"]
+  },
+  "include": ["scripts/**/*.ts", "lib/**/*.ts"],
+  "exclude": ["node_modules", ".next", ".scripts-build", "lib/**/*.test.ts", "lib/__fixtures__/**"]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "country-index-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "rm -rf .test-build && tsc -p tsconfig.test.json && node --test .test-build/lib",
+    "build:scripts": "rm -rf .scripts-build && tsc -p tsconfig.scripts.json",
+    "generate-template": "npm run build:scripts && node .scripts-build/scripts/generate-template.js",
+    "seed": "npm run build:scripts && node .scripts-build/scripts/seed.js"
+  },
+  "dependencies": {
+    "@azure/storage-blob": "^12.32.0",
+    "@next/env": "^16.3.0",
+    "bcryptjs": "^3.0.3",
+    "exceljs": "^4.4.0",
+    "mongodb": "^7.5.0",
+    "next": "16.3.0",
+    "next-auth": "^5.0.0-beta.32",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-markdown": "^10.1.0",
+    "recharts": "^3.10.1",
+    "rehype-sanitize": "^6.0.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
